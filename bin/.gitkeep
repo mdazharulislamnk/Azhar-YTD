@@ -1,0 +1,2 @@
+# Keeps the bin/ directory tracked in Git while ignoring large .exe binaries.
+# Run scripts/fetch-binaries.ps1 to populate yt-dlp.exe, ffmpeg.exe, and qjs.exe.

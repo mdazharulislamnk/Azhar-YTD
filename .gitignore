@@ -1,0 +1,57 @@
+# =============================================================================
+# Azhar YouTube Video Downloader — .gitignore
+# =============================================================================
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.manifest
+*.log
+
+# Compiled releases & installers (publish these via GitHub Releases instead)
+release/
+Output/
+
+# Large third-party binaries (ffmpeg.exe exceeds GitHub's 100 MB limit).
+# Run scripts/fetch-binaries.ps1 after cloning to download them automatically.
+bin/*.exe
+bin/*.dll
+bin/*.zip
+!bin/.gitkeep
+
+# Downloaded media & partial temp files
+*.mp4
+*.m4a
+*.mkv
+*.webm
+*.mp3
+*.part
+*.ytdl
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows OS clutter
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
